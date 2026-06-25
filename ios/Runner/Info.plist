@@ -45,5 +45,19 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+    <string>We need camera access so you can take photos.</string>
+
+    <key>NSMicrophoneUsageDescription</key>
+    <string>We need the microphone to record audio.</string>
+
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We use your location to show nearby results.</string>
+
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>We use your location in the background to send alerts.</string>
+
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>We need Bluetooth to connect to your device.</string>
 </dict>
 </plist>
