@@ -61,6 +61,11 @@ class PermissionDeniedView extends StatelessWidget {
       message: 'Allow exact alarms to remind you on time.',
       icon: Icons.alarm,
     ),
+    Permission.activityRecognition: PermissionDisplay(
+      title: 'Activity access needed',
+      message: 'Allow physical activity access to track your steps.',
+      icon: Icons.directions_run,
+    ),
   };
 
   static const PermissionDisplay _fallback = PermissionDisplay(

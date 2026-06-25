@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:permission_handler/permission_handler.dart';
 import 'package:permission_manager/core/permissionHandler/permission_manager.dart';
@@ -12,14 +14,14 @@ class PermissionTestScreen extends StatefulWidget {
 
 class _PermissionTestScreenState extends State<PermissionTestScreen> {
   // The permissions we want test buttons for.
-  final List<({String label, Permission permission})> _items = const [
+  final List<({String label, Permission permission})> _items = [
     (label: 'Camera', permission: Permission.camera),
     (label: 'Microphone', permission: Permission.microphone),
     (label: 'Background Location', permission: Permission.locationAlways),
     (label: 'Bluetooth', permission: Permission.bluetoothConnect),
     (label: 'Exact Alarm', permission: Permission.scheduleExactAlarm),
     (label: 'Location', permission: Permission.location),
-    // (label: 'Exact Alarm', permission: Permission.),
+    (label: 'Physical Activity', permission: Platform.isIOS ? Permission.sensors : Permission.activityRecognition),
   ];
 
   // Last result + current raw status, keyed by permission, for display.

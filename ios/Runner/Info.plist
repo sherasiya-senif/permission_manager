@@ -59,5 +59,8 @@
 
     <key>NSBluetoothAlwaysUsageDescription</key>
     <string>We need Bluetooth to connect to your device.</string>
+
+    <key>NSMotionUsageDescription</key>
+    <string>We use motion data to track your steps and activity.</string>
 </dict>
 </plist>
